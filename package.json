@@ -1,0 +1,33 @@
+{
+  "name": "pharmacy-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "api/index.js",
+  "scripts": {
+    "test": "node testDatabase.js",
+    "test:flow": "node test-complete-flow.js",
+    "test:twilio": "node test-twilio.js",
+    "test:notifications": "node -e \"import('./services/notificationService.js').then(m => m.NotificationService.testAllChannels())\"",
+    "test:simple": "node test.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test:integration": "node test-complete-flow.js"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^7.7.0",
+    "@supabase/supabase-js": "^2.86.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "react-router-dom": "^7.9.6",
+    "twilio": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
